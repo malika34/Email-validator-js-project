@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailChecker - Smart Email Validation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="asset/email-svgrepo-com.svg" alt="email logo">
+                <span>EmailChecker</span>
+            </div>
+            <ul>
+                <li><a href="/">Dashboard</a></li>
+                <li><a href="/">Features</a></li>
+                <li><a href="/">Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Check if your email address is valid</h1>
+            <form action="/validate" method="post">
+                <!-- Input Field to Validate Email Address -->
+                <input placeholder="Type your email here..." type="email" id="email" name="email" required>
+                <br><br>
+                <!-- Submit button -->
+                <input id="checkBtn" class="btn" type="submit" value="Check Now">
+            </form>
+        </div>
+
+        <div class="container">
+            <h2>Validation Result</h2>
+            <div id="resultCont">
+                Result will appear here after validation
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 EmailChecker | Built with ❤️ by Malik
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

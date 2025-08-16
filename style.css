@@ -83,6 +83,7 @@ input[type='text'] {
 
 #resultCont div::first-letter {
     text-transform: uppercase;
+    line-height: 1.8rem;
 }
 
 footer {

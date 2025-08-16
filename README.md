@@ -43,7 +43,7 @@ This tool helps you check if an email is deliverable, disposable, or has formatt
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/EmailChecker.git
+   git clone https://github.com/malika34/Email-validator-js-project.git
    ```
 2. Open the folder in VS Code or any code editor.
 
@@ -56,9 +56,10 @@ let key = "YOUR_API_KEY_HERE";
 ```
 
 5. Open index.html in your browser and test the app.
+
    📌 Live Demo
 
-👉 [Add your GitHub Pages / Netlify link here]
+👉 [https://malik-email-validator.vercel.app/]
 
 ## 🎯 Learning Outcomes
 
